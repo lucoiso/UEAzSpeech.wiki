@@ -1,5 +1,5 @@
 ## About
-![image](https://user-images.githubusercontent.com/77353979/182722300-9a85d697-53d0-46d3-a511-1503bd3a0511.png)
+![image](https://user-images.githubusercontent.com/77353979/186728644-49dfff9e-4868-43cd-972b-83601d0ab52a.png)
 
 A plugin integrating Azure Speech Cognitive Services to Unreal Engine with simple functions which can do these asynchronous tasks: 
 * Voice-To-Text (Convert a speech to a string)
@@ -20,6 +20,8 @@ And helper functions:
 * Qualify WAV File Path: Check if the filepath ends with the correct extension ".wav"
 * Qualify File Extension: Check if the file ends with the correct extension
 * Create New Directory: A helper function to create a new folder
+* Open Desktop Folder Picker: Open the default folder picker (Desktop only)
+* Check and Add Android Permission: Check if the app has a specified permission and add if not (Android only)
 
 ## Links
 
