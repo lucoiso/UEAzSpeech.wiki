@@ -111,6 +111,15 @@
 * **File Path**: The file path to load;  
 * **File Name**: The file name to load;  
 * **C++ Header**: #include "AzSpeech/AzSpeechHelper.h";  
+
+## Open Desktop Folder Picker (Desktop only)
+![azspeech_newfunc](https://user-images.githubusercontent.com/77353979/186728963-cf85d992-1832-4ccc-a934-895107d3b2c8.png)
+* **Open Desktop Folder Picker**: Open the default folder picker and return the path as string;
+
+## Check and Add Android Permission (Android only)
+![azspeech_exposedfunc](https://user-images.githubusercontent.com/77353979/186729157-59f06d11-19a0-4fc5-bb14-bcf0f751cf02.png)
+* **Check and Add Android Permission**: Check if the app has a specified permission and add if not;
+* **In Permission Str**: The permission as string (https://developer.android.com/reference/android/Manifest.permission);
  
 # More information
 ## How to get the Speech Service API Access Key and Region ID
