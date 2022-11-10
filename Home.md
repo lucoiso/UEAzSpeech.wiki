@@ -1,3 +1,7 @@
+_Note: AzSpeech v5.2.0 changed a lot of things. The documentation will be updated soon!_
+
+---
+
 ## About
 ![image](https://user-images.githubusercontent.com/77353979/186728644-49dfff9e-4868-43cd-972b-83601d0ab52a.png)
 
