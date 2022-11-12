@@ -31,48 +31,56 @@ Synthesizers tasks are responsible to convert a given text into audio. It can be
 There are currently 8 synthesizer tasks in the plugin:
 
 ## Text to Speech
+![image](https://user-images.githubusercontent.com/77353979/201474742-39b04681-e3c5-474e-9f42-e6ebb86f9529.png)
 
 ```
 C++ Include: #include "AzSpeech/Tasks/TextToSpeechAsync.h"
 ```
 
 ## Text to .wav File
+![image](https://user-images.githubusercontent.com/77353979/201474790-4e6c751d-270b-44af-95c1-2e4615da0dfc.png)
 
 ```
 C++ Include: #include "AzSpeech/Tasks/TextToWavFileAsync.h"
 ```
 
 ## Text to Audio Data
+![image](https://user-images.githubusercontent.com/77353979/201474783-6ca4371f-b81c-491a-930d-de50235a90a8.png)
 
 ```
 C++ Include: #include "AzSpeech/Tasks/TextToAudioDataAsync.h"
 ```
 
 ## Text to Sound Wave
+![image](https://user-images.githubusercontent.com/77353979/201474799-b5fcc9fd-f0a3-4701-9c7f-15dda1c70fe8.png)
 
 ```
 C++ Include: #include "AzSpeech/Tasks/TextToSoundWaveAsync.h"
 ```
 
 ## SSML to Speech
+![image](https://user-images.githubusercontent.com/77353979/201474815-dc12423e-3f64-4d5e-bca1-764a2d186a30.png)
 
 ```
 C++ Include: #include "AzSpeech/Tasks/SSMLToSpeechAsync.h"
 ```
 
 ## SSML to .wav File
+![image](https://user-images.githubusercontent.com/77353979/201474820-81217106-5fb5-479e-861f-b8e068649638.png)
 
 ```
 C++ Include: #include "AzSpeech/Tasks/SSMLToWavFileAsync.h"
 ```
 
 ## SSML to Audio Data
+![image](https://user-images.githubusercontent.com/77353979/201474826-cdee6f1c-ab68-4936-bd4b-cd9a8751ef3a.png)
 
 ```
 C++ Include: #include "AzSpeech/Tasks/SSMLToAudioDataAsync.h"
 ```
 
 ## SSML to Sound Wave
+![image](https://user-images.githubusercontent.com/77353979/201474833-dee61a20-e45c-4e28-8880-6158ec367345.png)
 
 ```
 C++ Include: #include "AzSpeech/Tasks/SSMLToSoundWaveAsync.h"
