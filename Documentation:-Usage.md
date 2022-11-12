@@ -88,6 +88,51 @@ C++ Include: #include "AzSpeech/Tasks/SSMLToSoundWaveAsync.h"
 
 # Helper Functions Library
 
+## Convert File to Sound Wave
+![image](https://user-images.githubusercontent.com/77353979/201474954-39fefb99-0ca6-4099-86ab-d800a439ff4f.png)
+
+Description: Runtime USoundWave importer via Audio File.
+
+## Convert Audio Data to Sound Wave
+
+Description: Runtime USoundWave importer via Audio Data Buffer.
+
+## Load XML to String
+
+Description: Load an XML file and pass its content to a string. (Useful to load SSML files)
+
+## Qualify Path
+
+Description: Check if the path ends with '/'.
+
+## Qualify XML File Path
+
+Description: Check if the file path ends with the correct extension ".xml".
+
+## Qualify WAV File Path
+
+Description: Check if the file path ends with the correct extension ".wav".
+
+## Qualify File Extension
+
+Description: Check if the file ends with the correct extension.
+
+## Create New Directory
+
+Description: A helper function to create a new folder.
+
+## Open Desktop Folder Picker
+
+Description: Open the default folder picker. (Desktop only)
+
+## Check and Add Android Permission
+
+Description: Check if the app has a specified permission and try adding if not. (Android only)
+
+## Is Audio Data Valid
+
+Description: Check if the Audio Data container is empty or not.
+
 ---
 
 _Work in Progress - Updating the new Documentation..._
