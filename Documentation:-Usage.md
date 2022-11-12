@@ -10,8 +10,16 @@ There are currently two tasks performing recognition in this plugin:
 ## Speech to Text:  
 ![image](https://user-images.githubusercontent.com/77353979/201474091-fc8cb7f6-e8aa-4255-ae5a-e5c0f407df85.png)
 
+```
+C++ Include: #include "AzSpeech/Tasks/SpeechToTextAsync.h"
+```
+
 ## .wav File to Text:  
 ![image](https://user-images.githubusercontent.com/77353979/201474132-36a17412-3d2c-4131-ac14-7f4bde5decdb.png)
+
+```
+C++ Include: #include "AzSpeech/Tasks/WavFileToTextAsync.h"
+```
 
 # Synthesizers
 
