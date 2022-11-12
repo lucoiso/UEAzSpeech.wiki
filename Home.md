@@ -14,17 +14,17 @@ A plugin integrating Azure Speech Cognitive Services to Unreal Engine with simpl
 * SSML to Sound Wave
 
 And helper functions:
-* Convert File to Sound Wave: Runtime USoundWave importer via Audio File
-* Convert Audio Data to Sound Wave: Runtime USoundWave importer via Audio Data Buffer
-* Load XML to String: Load an XML file and pass its content to a string
-* Qualify Path: Check if the path ends with '/'
-* Qualify XML File Path: Check if the file path ends with the correct extension ".xml"
-* Qualify WAV File Path: Check if the file path ends with the correct extension ".wav"
-* Qualify File Extension: Check if the file ends with the correct extension
-* Create New Directory: A helper function to create a new folder
-* Open Desktop Folder Picker: Open the default folder picker (Desktop only)
-* Check and Add Android Permission: Check if the app has a specified permission and add if not (Android only)
-* Is Audio Data Valid: Check if the Audio Data container is empty or not  
+* Convert File to Sound Wave  
+* Convert Audio Data to Sound Wave  
+* Load XML to String  
+* Qualify Path  
+* Qualify XML File Path  
+* Qualify WAV File Path  
+* Qualify File Extension  
+* Create New Directory  
+* Open Desktop Folder Picker  
+* Check and Add Android Permission  
+* Is Audio Data Valid  
 
 ## Links
 
