@@ -94,45 +94,51 @@ C++ Include: #include "AzSpeech/Tasks/SSMLToSoundWaveAsync.h"
 Description: Runtime USoundWave importer via Audio File.
 
 ## Convert Audio Data to Sound Wave
+![image](https://user-images.githubusercontent.com/77353979/201475260-df13494e-fda8-446c-9642-bf6e07b6f9af.png)
 
 Description: Runtime USoundWave importer via Audio Data Buffer.
 
 ## Load XML to String
+![image](https://user-images.githubusercontent.com/77353979/201475254-840eb98a-f0fd-46da-ad1a-5d2df1a00a5e.png)
 
 Description: Load an XML file and pass its content to a string. (Useful to load SSML files)
 
 ## Qualify Path
+![image](https://user-images.githubusercontent.com/77353979/201475250-e27945e1-bd6c-4379-9046-be883dfb2b62.png)
 
 Description: Check if the path ends with '/'.
 
 ## Qualify XML File Path
+![image](https://user-images.githubusercontent.com/77353979/201475242-8b0838e1-6c85-4f23-aa33-2a46e02967b5.png)
 
 Description: Check if the file path ends with the correct extension ".xml".
 
 ## Qualify WAV File Path
+![image](https://user-images.githubusercontent.com/77353979/201475238-2fdf7572-f055-4226-b2d3-1d2b22afc4fb.png)
 
 Description: Check if the file path ends with the correct extension ".wav".
 
 ## Qualify File Extension
+![image](https://user-images.githubusercontent.com/77353979/201475232-af387d16-85bb-4bbd-a446-bee226e414b2.png)
 
 Description: Check if the file ends with the correct extension.
 
 ## Create New Directory
+![image](https://user-images.githubusercontent.com/77353979/201475224-b5188500-969c-4fec-ba1b-daa8ba1a5200.png)
 
 Description: A helper function to create a new folder.
 
 ## Open Desktop Folder Picker
+![image](https://user-images.githubusercontent.com/77353979/201475213-7420b3a3-aa04-4595-b1fe-915e7cd283cf.png)
 
 Description: Open the default folder picker. (Desktop only)
 
 ## Check and Add Android Permission
+![image](https://user-images.githubusercontent.com/77353979/201475202-4d40c8e0-2640-42e4-ab4d-1468a38522f3.png)
 
 Description: Check if the app has a specified permission and try adding if not. (Android only)
 
 ## Is Audio Data Valid
+![image](https://user-images.githubusercontent.com/77353979/201475191-f4e78823-5bf3-4417-9f5e-6b26af54f85e.png)
 
 Description: Check if the Audio Data container is empty or not.
-
----
-
-_Work in Progress - Updating the new Documentation..._
