@@ -27,6 +27,6 @@ To use a task, you'll need to include the specific header:
 
 Note: In C++, the class name is similar to the include and the task creation function is the class name minus the "Async". For example:
 1. Using Speech to Text:  
-a. Class name: _SpeechToTextAsync  _
+a. Class name: _SpeechToTextAsync_  
 b. Function name: _SpeechToText_  
 c. Call: _SpeechToTextAsync::SpeechToText(PARAMS...);_
