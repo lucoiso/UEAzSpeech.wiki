@@ -120,9 +120,3 @@
 ![azspeech_exposedfunc](https://user-images.githubusercontent.com/77353979/186729157-59f06d11-19a0-4fc5-bb14-bcf0f751cf02.png)
 * **Check and Add Android Permission**: Check if the app has a specified permission and add if not;
 * **In Permission Str**: The permission as string (https://developer.android.com/reference/android/Manifest.permission);
- 
-# More information
-## How to get the Speech Service API Access Key and Region ID
-![image](https://user-images.githubusercontent.com/77353979/157915218-c636d31c-7f7d-4d89-8842-708a6bfbe9c5.png)
-
-See the official Microsoft documentation for Azure Cognitive Services: https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/
