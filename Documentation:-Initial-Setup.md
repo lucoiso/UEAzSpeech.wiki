@@ -30,3 +30,8 @@ Note: In C++, the class name is similar to the include and the task creation fun
 a. Class name: _SpeechToTextAsync_  
 b. Function name: _SpeechToText_  
 c. Call: _SpeechToTextAsync::SpeechToText(PARAMS...);_
+
+2. Using .wav File to Text:  
+a. Class name: _WavFileToTextAsync_  
+b. Function name: _WavFileToText_  
+c. Call: _WavFileToTextAsync::WavFileToText(PARAMS...);_
