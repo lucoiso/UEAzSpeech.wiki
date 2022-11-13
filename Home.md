@@ -1,7 +1,7 @@
 ## About
 ![image](https://user-images.githubusercontent.com/77353979/201473524-d6703c1e-0c6b-49c9-bfa7-bfc732d25c4a.png)
 
-A plugin integrating Azure Speech Cognitive Services to Unreal Engine with simple functions which can do these asynchronous tasks: 
+A plugin that integrates Azure Speech Cognitive Services to Unreal Engine with simple functions which can do these asynchronous tasks: 
 * Speech to Text
 * .wav File to Text
 * Text to Speech
