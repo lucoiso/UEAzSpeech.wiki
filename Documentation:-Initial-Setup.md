@@ -6,7 +6,7 @@ Note that if your project doesn't have a 'Plugins' folder, you can create one.
 Download and install the plugin directly from [Unreal Marketplace](https://www.unrealengine.com/marketplace/en-US/product/azspeech-async-text-to-voice-and-voice-to-text).
 
 ## Setup
-![image](https://user-images.githubusercontent.com/77353979/201473629-13349a5f-8296-421b-a94a-a2b165516067.png)
+![19201080_2](https://user-images.githubusercontent.com/77353979/208755889-c13c55ae-41aa-4f9b-96e0-e2638a254e66.png)
 
 Fill the settings with your Microsoft Azure credentials and default parameters.
 
