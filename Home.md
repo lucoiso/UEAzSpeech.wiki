@@ -1,5 +1,5 @@
 ## About
-![image](https://user-images.githubusercontent.com/77353979/201473524-d6703c1e-0c6b-49c9-bfa7-bfc732d25c4a.png)
+![19201080](https://user-images.githubusercontent.com/77353979/208755832-6880f39f-4c48-4b82-a8cc-177a320eaa80.png)
 
 A plugin that integrates Azure Speech Cognitive Services to Unreal Engine with simple functions which can do these asynchronous tasks: 
 * Speech to Text
@@ -25,6 +25,7 @@ And helper functions:
 * Open Desktop Folder Picker  
 * Check and Add Android Permission  
 * Is Audio Data Valid  
+Check Return from Recognition Map  
 
 ## Links
 
