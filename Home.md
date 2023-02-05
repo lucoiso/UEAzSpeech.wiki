@@ -34,3 +34,4 @@ Check Return from Recognition Map
 * [Microsoft Documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/)  
 * [Supported languages](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/language-support)  
 * [Email](mailto:contatolukevboas@gmail.com)  
+* [Example Project: SpeechGPT](https://github.com/lucoiso/UESpeechGPT)  
