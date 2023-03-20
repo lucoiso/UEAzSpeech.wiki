@@ -1,3 +1,5 @@
+![Functions](https://user-images.githubusercontent.com/77353979/226221604-df48cf57-b9b0-4b63-a4b3-a115af700d26.png)
+
 # Recognizers
 
 Recognizers tasks will convert a determined audio into a text. It can be either speech or a .wav file.  
