@@ -6,7 +6,7 @@ These values will be used as default values of the tasks. They will be used by t
 
 Note that Subscription Options are obligatory to contain values, or some tasks won't work as expected, mainly editor tools.
 
-About the Subscription Options:
+## Default Options: Subscription Options:
 * Subscription Key is the Key 1 or 2 found in Azure Portal.
 
 ## Thread
