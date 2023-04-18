@@ -13,6 +13,6 @@ These options are related to how the generated threads behaves.
 Except the Viseme property, all properties are useful for debugging. The 'Filter Viseme Facial Expression' option will remove all viseme data that doesn't contains the Animation property from SSML based synthesis tasks w/ viseme.
 
 ## Extras
-* Phrase List Map: Phrase List groups to use in recognition tasks. ([Microsoft Documentation: Phrase List](https://learn.microsoft.com/en-us/azure/cognitive-services/speech-service/improve-accuracy-phrase-list?tabs=terminal&pivots=programming-language-cpp))  
-* String Delimiters: These delimiters are used by the Check Result From Recognition Map function to separate words in a phrase.  
-* Recognition Map: A helper map to check recognition values with a match map in Check Result From Recognition Map function  
+* **Phrase List Map**: Phrase List groups to use in recognition tasks. ([Microsoft Documentation: Phrase List](https://learn.microsoft.com/en-us/azure/cognitive-services/speech-service/improve-accuracy-phrase-list?tabs=terminal&pivots=programming-language-cpp))  
+* **String Delimiters**: These delimiters are used by the Check Result From Recognition Map function to separate words in a phrase.  
+* **Recognition Map**: A helper map to check recognition values with a match map in Check Result From Recognition Map function  
