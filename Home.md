@@ -36,6 +36,7 @@ AzSpeech also includes a new Editor Tool to generate audios as USoundWaves direc
 ![Tool](https://user-images.githubusercontent.com/77353979/226608065-6de13528-353e-4319-981c-0432a945d1bd.png)
 
 ## Links
+* [💖 Support Me](https://github.com/sponsors/lucoiso)  
 * [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/en-US/product/azspeech-async-text-to-voice-and-voice-to-text)
 * [Unreal Engine Forum](https://forums.unrealengine.com/t/free-azspeech-plugin-text-to-speech-speech-to-text-and-more-with-microsoft-azure-cognitive-services/)
 * [Microsoft Documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/)
