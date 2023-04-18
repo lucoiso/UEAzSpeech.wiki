@@ -19,3 +19,7 @@ All STT/TTS tasks have 2 versions: **with Default Options** and **with Custom Op
 * SSML to Audio Data
 * SSML to Sound Wave
 * Check Return from Recognition Map
+
+## Structures
+
+![image](https://user-images.githubusercontent.com/77353979/232868554-ccd41f0f-9ebb-4287-bdb7-62f4573d6674.png)
